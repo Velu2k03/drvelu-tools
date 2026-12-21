@@ -8,7 +8,7 @@ leptos = { version = "0.8", features = ["csr"] }
 leptos_router = "0.8"
 console_error_panic_hook = "0.1"
 wasm-bindgen = "0.2"
-web-sys = { version = "0.3", features = ["File", "FileList", "HtmlInputElement", "DragEvent", "DataTransfer"] }
+web-sys = { version = "0.3", features = ["File", "FileList", "HtmlInputElement", "DragEvent", "DataTransfer", "Event", "KeyboardEvent"] }
 
 [profile.release]
 opt-level = "z"
