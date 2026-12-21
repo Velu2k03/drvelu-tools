@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>logo-dark</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M132 36 L380 36 C433.019 36 476 78.981 476 132 L476 380 C476 433.019 433.019 476 380 476 L132 476 C78.981 476 36 433.019 36 380 L36 132 C36 78.981 78.981 36 132 36 Z" fill="#18181b"/>
+    <path d="M150 402 L150 118 L245 118 C345 118 402 178 402 260 C402 342 345 402 245 402 Z" fill="none" stroke="#ffffff" stroke-width="36" stroke-miterlimit="10"/>
+    <circle cx="150" cy="104" r="14" fill="#ffffff"/>
+    <circle cx="150" cy="104" r="6" fill="#18181b"/>
+    <polygon points="188,178 262,352 338,178 286,178 262,238 238,178" fill="#d93829"/>
+    <polyline points="198,278 240,278 254,244 270,310 282,278 330,278" fill="none" stroke="#18181b" stroke-width="9" stroke-miterlimit="10"/>
+    <circle cx="388" cy="368" r="50" fill="#18181b"/>
+    <circle cx="388" cy="368" r="42" fill="#d93829"/>
+    <circle cx="388" cy="368" r="22" fill="#18181b"/>
+    <circle cx="388" cy="368" r="14" fill="#d93829"/>
+  </g>
+</svg>
